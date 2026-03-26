@@ -1,0 +1,76 @@
+﻿<Page
+    x:Class="QUIZ_APPLICATION.MainPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:QUIZ_APPLICATION"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+
+    <Grid Background="CornflowerBlue">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <Border Grid.Row="0"
+                Background="#2596be"
+                Padding="20"
+                BorderBrush="AliceBlue">
+            <TextBlock Text="WELCOME TO THE QUIZ APP"
+                       HorizontalAlignment="Center"
+                       FontSize="30"
+                       FontWeight="SemiBold"/>
+           
+           
+            
+        </Border>
+        <StackPanel Orientation="Vertical"
+                    Grid.Row="1"
+                    Margin="20,30,20,0"
+            >
+            <TextBlock Text="Question TEXT"
+                       Name="Questiontextblock"
+                       FontFamily="Arial Rounded MT Bold"
+                       FontSize="35"
+                       FontWeight="ExtraBlack"
+                       Padding="20"/>
+            <RadioButton Content="option 1"
+                         Name="option1radiobutton"
+                         FontSize="24"
+                         Margin="40,0,0,0"/>
+            <RadioButton Content="option 2"
+              Name="option2radiobutton"
+              FontSize="24"
+              Margin="40,0,0,0"/>
+            <RadioButton Content="option 3"
+              Name="option3radiobutton"
+              FontSize="24"
+              Margin="40,0,0,0"/>
+            <RadioButton Content="option 4"
+              Name="option4radiobutton"
+              FontSize="24"
+              Margin="40,0,0,0"/>
+            <Button x:Name="submitbutton" Content="Submit"
+                    FontSize="28"
+                    
+                    HorizontalAlignment="Center"
+                    Padding="20"
+                    CornerRadius="10"
+                    BorderBrush="#2596be"
+                    Width="250" Click="Button_Click"/>
+            <TextBlock Name="ResultTextBox"
+                       FontSize="28"
+                       HorizontalAlignment="Center"
+                       Margin="0,20,0,0"
+                       Text="Score: 0"
+                       FontWeight="Bold"/>
+            <TextBlock Name="txttimerbox"
+                       Text="Time Left: 30s"
+                       FontSize="28"
+                       FontWeight="Bold"
+                       HorizontalAlignment="Center"
+                       Margin="0,20,0,0"/>
+        </StackPanel>
+    </Grid>
+</Page>
